@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Sobhanwhach؛ فروشگاه ساعت‌های خاص و لوکس">
+  <title>SOBHANWHACH | زمان، فراتر از انتظار</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="announcement">✦ تجربه‌ای متفاوت از خرید ساعت‌های خاص ✦</div>
+
+  <header class="header">
+    <div class="header-inner">
+      <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <a href="#home" class="logo" aria-label="صفحه اصلی Sobhanwhach">
+        <span class="logo-icon">S</span>
+        <span>SOBHAN<span class="gold">WHACH</span></span>
+      </a>
+
+      <nav class="navigation" id="navigation">
+        <a href="#home" class="active">خانه</a>
+        <a href="#shop">فروشگاه</a>
+        <a href="#collections">کلکسیون‌ها</a>
+        <a href="#about">درباره ما</a>
+        <a href="#contact">تماس با ما</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="searchToggle" aria-label="جستجو">⌕</button>
+        <button class="icon-btn cart-button" id="cartToggle" aria-label="سبد خرید">
+          ♧ <span class="cart-count" id="cartCount">۰</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="search-panel" id="searchPanel">
+      <input id="searchInput" type="search" placeholder="نام ساعت یا برند را جستجو کنید..." aria-label="جستجوی محصولات">
+      <button id="searchButton" type="button">جستجو</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <span class="eyebrow">THE ART OF TIME</span>
+        <h1>زمان را <span>متفاوت تجربه کن.</span></h1>
+        <p>انتخابی فراتر از یک ساعت؛ ترکیبی از اصالت، ظرافت و شکوه.</p>
+        <div class="hero-actions">
+          <a href="#shop" class="btn btn-gold">مشاهده کلکسیون <span>←</span></a>
+          <a href="#about" class="btn btn-outline">داستان ما</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>PREMIUM</strong><span>انتخاب خاص</span></div>
+          <div><strong>24/7</strong><span>همراه شما</span></div>
+          <div><strong>STYLE</strong><span>سبک ماندگار</span></div>
+        </div>
+      </div>
+
+      <div class="hero-watch" aria-hidden="true">
+        <div class="watch-glow"></div>
+        <div class="watch-placeholder">
+          <span>SW</span>
+          <small>TIMELESS ELEGANCE</small>
+        </div>
+      </div>
+      <div class="hero-number">SOBHANWHACH / 01</div>
+    </section>
+
+    <section class="features" aria-label="ویژگی‌های فروشگاه">
+      <div class="feature"><span>✧</span><div><strong>انتخاب خاص</strong><small>محصولات منتخب</small></div></div>
+      <div class="feature"><span>◇</span><div><strong>خرید مطمئن</strong><small>تجربه خرید آسان</small></div></div>
+      <div class="feature"><span>◷</span><div><strong>پشتیبانی</strong><small>همراه مشتریان</small></div></div>
+      <div class="feature"><span>✦</span><div><strong>سبک ماندگار</strong><small>زیبایی در جزئیات</small></div></div>
+    </section>
+
+    <section class="section" id="collections">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">OUR COLLECTION</span>
+          <h2>دنیای ساعت‌های خاص</h2>
+          <p>سبکی که شخصیت شما را تعریف می‌کند.</p>
+        </div>
+      </div>
+
+      <div class="collection-grid">
+        <a href="#shop" class="collection-card collection-men">
+          <div class="collection-info"><span>01 / MEN</span><h3>کلکسیون مردانه</h3><small>مشاهده محصولات ←</small></div>
+        </a>
+        <a href="#shop" class="collection-card collection-women">
+          <div class="collection-info"><span>02 / WOMEN</span><h3>کلکسیون زنانه</h3><small>مشاهده محصولات ←</small></div>
+        </a>
+        <a href="#shop" class="collection-card collection-luxury">
+          <div class="collection-info"><span>03 / LUXURY</span><h3>کلکسیون لوکس</h3><small>مشاهده محصولات ←</small></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="section products-section" id="shop">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">THE COLLECTION</span>
+          <h2>محصولات فروشگاه</h2>
+          <p>محصولات پس از اتصال دیتابیس در این قسمت نمایش داده می‌شوند.</p>
+        </div>
+        <span class="product-count" id="productCount">۰ محصول</span>
+      </div>
+
+      <div class="shop-toolbar">
+        <input id="shopSearch" type="search" placeholder="جستجوی ساعت..." aria-label="جستجوی ساعت">
+        <select id="sortProducts" aria-label="مرتب‌سازی محصولات">
+          <option value="default">مرتب‌سازی پیش‌فرض</option>
+          <option value="cheap">ارزان‌ترین</option>
+          <option value="expensive">گران‌ترین</option>
+          <option value="newest">جدیدترین</option>
+        </select>
+      </div>
+
+      <!-- محل نمایش محصولات دیتابیس؛ عمداً خالی گذاشته شده است. -->
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <div class="empty-products" id="emptyProducts">
+        <span class="empty-icon">◷</span>
+        <h3>کلکسیون به‌زودی اینجا قرار می‌گیرد</h3>
+        <p>پس از اتصال دیتابیس و افزودن محصولات از پنل مدیریت، ساعت‌ها در این بخش نمایش داده می‌شوند.</p>
+      </div>
+    </section>
+
+    <section class="brand-story" id="about">
+      <div class="story-image">
+        <div class="story-art"><span>SW</span><small>THE ART OF TIME</small></div>
+      </div>
+      <div class="story-content">
+        <span class="eyebrow">OUR PHILOSOPHY</span>
+        <h2>زمان می‌گذرد،<span>اصالت می‌ماند.</span></h2>
+        <p>در Sobhanwhach باور داریم ساعت تنها وسیله‌ای برای نمایش زمان نیست؛ بلکه بخشی از سبک زندگی و شخصیت شماست.</p>
+        <a href="#contact" class="btn btn-gold">ارتباط با ما</a>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <span class="eyebrow">STAY CONNECTED</span>
+      <h2>از دنیای Sobhanwhach باخبر باش</h2>
+      <p>برای اطلاع از محصولات جدید و پیشنهادهای ویژه همراه ما باش.</p>
+      <form id="newsletterForm">
+        <input type="email" placeholder="آدرس ایمیل شما" required aria-label="آدرس ایمیل">
+        <button type="submit">عضویت</button>
+      </form>
+      <small class="form-note">فرم عضویت پس از اتصال سرویس خبرنامه فعال می‌شود.</small>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="footer-main">
+      <div>
+        <a href="#home" class="logo footer-logo"><span class="logo-icon">S</span><span>SOBHAN<span class="gold">WHACH</span></span></a>
+        <p>زمان، فراتر از انتظار.</p>
+      </div>
+      <div>
+        <h3>دسترسی سریع</h3>
+        <a href="#home">خانه</a><a href="#shop">فروشگاه</a><a href="#about">درباره ما</a>
+      </div>
+      <div>
+        <h3>خدمات مشتریان</h3>
+        <a href="#contact">تماس با ما</a><a href="#shop">مشاهده محصولات</a>
+        <a href="#home">بازگشت به بالا ↑</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© SOBHANWHACH - تمامی حقوق محفوظ است.</span>
+      <span>CRAFTED WITH ELEGANCE ✦</span>
+    </div>
+  </footer>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="drawer-header">
+      <h3>سبد خرید</h3>
+      <button id="closeCart" aria-label="بستن سبد خرید">×</button>
+    </div>
+    <div id="cartItems" class="drawer-items">
+      <p class="cart-empty">سبد خرید شما فعلاً خالی است.</p>
+    </div>
+    <div class="drawer-footer">
+      <div class="drawer-total"><span>جمع کل</span><strong id="cartTotal">۰ تومان</strong></div>
+      <button class="btn btn-gold checkout-placeholder" type="button">ادامه خرید پس از راه‌اندازی فروشگاه</button>
+    </div>
+  </aside>
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
